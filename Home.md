@@ -1,7 +1,7 @@
 
 # COT Tracker
 
-The Cot Tracker contains a detailed settings file that allows for easy configuration. [Configuration](Configuration).
+The Cot Tracker contains a detailed settings file that allows for easy configuration. See the [Configuration](Configuration) page for information about the parameters.
 
 There are two principle applications in this project, the Ingester and Cot_Plot.
 
