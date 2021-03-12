@@ -17,8 +17,8 @@ In the root directory of the project there is a settings.json which contains par
 **output file name**: this is used to name the database file where the data is archived.
 
 **data type**: is used to identify the dataset that will be imported. It allows the program to use preconfigured knowledge of the dataset to recognise column headers. Currently two data types are supported:
-  * DFaO - Disaggregated Futures and Options
-  * TiFF - Traders in Financial Futures
+  * **DFaO** - Disaggregated Futures and Options
+  * **TiFF** - Traders in Financial Futures
 
 **download**: a sub group for dataset download settings.
 
